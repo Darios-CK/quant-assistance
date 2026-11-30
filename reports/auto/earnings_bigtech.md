@@ -4,7 +4,7 @@
 - **Ereignisse:** 484 von 18.04.2002 bis 17.11.2026
 - **Typische Überraschung (1 Standardabweichung):** 25,03 %
 - **Quelle:** Yahoo Finance (Gewinntermine mit Konsens) · Kurse: Yahoo Finance, FRED, Bundesbank, EZB (Tageswerte)
-- **Erstellt:** 27.11.2026 15:23
+- **Erstellt:** 30.11.2026 17:12
 
 Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte, wenn die Überraschung um eine typische Größe höher ausfiel. *Oberes/unteres Drittel* = Ereignisse mit den größten bzw. kleinsten Überraschungen (Ø Bewegung, Anteil steigend, Fälle). *Normal* = durchschnittliche Bewegung über gleich viele Tage ohne Bezug zum Ereignis. *q* = p-Wert nach Korrektur für alle Tests dieser Tabelle; belastbar heißt q < 0,10 und mindestens 20 Fälle. *Hälften gleich* = Richtung in der ersten und zweiten Hälfte der Ereignisse dieselbe. *(bereinigt)* = Einzelaktie/Sektor abzüglich Beta × Index (S&P 500 bzw. DAX), Beta aus dem Jahr vor dem Ereignis.
 
@@ -12,7 +12,7 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 |---|---|---:|---:|---|---|---:|---:|---:|---|---|
 | Alle 6 Firmen zusammen (bereinigt) | Reaktionstag | 481 | +1,56% | +2,89% (69 % ↑, n=160) | -0,75% (42 % ↑, n=160) | – | <0,001 | <0,001 | ja | belastbar |
 | Alle 6 Firmen zusammen (bereinigt) | 1 Woche | 481 | +1,70% | +2,69% (61 % ↑, n=160) | -1,24% (36 % ↑, n=160) | – | <0,001 | <0,001 | ja | belastbar |
-| Alle 6 Firmen zusammen (bereinigt) | 1 Monat | 478 | +1,62% | +2,97% (57 % ↑, n=159) | -0,94% (43 % ↑, n=159) | – | 0,001 | 0,007 | ja | belastbar |
+| Alle 6 Firmen zusammen (bereinigt) | 1 Monat | 479 | +1,61% | +2,97% (57 % ↑, n=159) | -0,95% (43 % ↑, n=159) | – | 0,001 | 0,008 | ja | belastbar |
 | Alle 6 Firmen zusammen (bereinigt) | 60 Tage | 475 | +1,78% | +6,89% (68 % ↑, n=158) | +3,10% (44 % ↑, n=158) | – | 0,016 | 0,040 | ja | belastbar |
 | AAPL (bereinigt) | Reaktionstag | 88 | +1,18% | +3,26% (79 % ↑, n=29) | -0,54% (38 % ↑, n=29) | – | 0,032 | 0,070 | ja | belastbar |
 | AAPL (bereinigt) | 1 Woche | 88 | +0,97% | +3,82% (76 % ↑, n=29) | -0,44% (45 % ↑, n=29) | – | 0,189 | 0,278 | ja | kein Muster |
@@ -24,11 +24,11 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 | MSFT (bereinigt) | 60 Tage | 98 | +1,69% | +4,53% (75 % ↑, n=32) | +0,30% (47 % ↑, n=32) | – | 0,068 | 0,128 | ja | Tendenz |
 | GOOGL (bereinigt) | Reaktionstag | 87 | +1,60% | +2,76% (79 % ↑, n=29) | -1,25% (38 % ↑, n=29) | – | 0,015 | 0,040 | ja | belastbar |
 | GOOGL (bereinigt) | 1 Woche | 87 | +2,03% | +2,21% (66 % ↑, n=29) | -2,15% (31 % ↑, n=29) | – | 0,006 | 0,019 | ja | belastbar |
-| GOOGL (bereinigt) | 1 Monat | 87 | +1,90% | +2,47% (55 % ↑, n=29) | -2,41% (28 % ↑, n=29) | – | 0,056 | 0,112 | ja | Tendenz |
+| GOOGL (bereinigt) | 1 Monat | 87 | +1,91% | +2,47% (55 % ↑, n=29) | -2,41% (28 % ↑, n=29) | – | 0,056 | 0,112 | ja | Tendenz |
 | GOOGL (bereinigt) | 60 Tage | 86 | +1,35% | +4,13% (64 % ↑, n=28) | +0,77% (32 % ↑, n=28) | – | 0,320 | 0,407 | ja | kein Muster |
 | AMZN (bereinigt) | Reaktionstag | 84 | +2,87% | +3,68% (68 % ↑, n=28) | -2,78% (25 % ↑, n=28) | – | 0,004 | 0,014 | ja | belastbar |
 | AMZN (bereinigt) | 1 Woche | 84 | +3,30% | +3,37% (61 % ↑, n=28) | -4,09% (25 % ↑, n=28) | – | 0,006 | 0,019 | ja | belastbar |
-| AMZN (bereinigt) | 1 Monat | 83 | +3,43% | +3,64% (63 % ↑, n=27) | -3,55% (37 % ↑, n=27) | – | 0,019 | 0,045 | ja | belastbar |
+| AMZN (bereinigt) | 1 Monat | 84 | +3,32% | +3,66% (64 % ↑, n=28) | -2,97% (39 % ↑, n=28) | – | 0,023 | 0,053 | ja | belastbar |
 | AMZN (bereinigt) | 60 Tage | 83 | +3,05% | +6,31% (59 % ↑, n=27) | +1,59% (41 % ↑, n=27) | – | 0,118 | 0,194 | ja | kein Muster |
 | META (bereinigt) | Reaktionstag | 56 | +1,86% | +4,71% (61 % ↑, n=18) | -3,40% (33 % ↑, n=18) | – | 0,158 | 0,246 | ja | kein Muster |
 | META (bereinigt) | 1 Woche | 56 | +1,96% | +4,95% (50 % ↑, n=18) | -4,18% (28 % ↑, n=18) | – | 0,206 | 0,289 | ja | kein Muster |
