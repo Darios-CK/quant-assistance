@@ -4,7 +4,7 @@
 - **Ereignisse:** 484 von 18.04.2002 bis 17.11.2026
 - **Typische Überraschung (1 Standardabweichung):** 25,03 %
 - **Quelle:** Yahoo Finance (Gewinntermine mit Konsens) · Kurse: Yahoo Finance, FRED, Bundesbank, EZB (Tageswerte)
-- **Erstellt:** 30.11.2026 17:12
+- **Erstellt:** 02.12.2026 00:04
 
 Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte, wenn die Überraschung um eine typische Größe höher ausfiel. *Oberes/unteres Drittel* = Ereignisse mit den größten bzw. kleinsten Überraschungen (Ø Bewegung, Anteil steigend, Fälle). *Normal* = durchschnittliche Bewegung über gleich viele Tage ohne Bezug zum Ereignis. *q* = p-Wert nach Korrektur für alle Tests dieser Tabelle; belastbar heißt q < 0,10 und mindestens 20 Fälle. *Hälften gleich* = Richtung in der ersten und zweiten Hälfte der Ereignisse dieselbe. *(bereinigt)* = Einzelaktie/Sektor abzüglich Beta × Index (S&P 500 bzw. DAX), Beta aus dem Jahr vor dem Ereignis.
 
@@ -28,7 +28,7 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 | GOOGL (bereinigt) | 60 Tage | 86 | +1,35% | +4,13% (64 % ↑, n=28) | +0,77% (32 % ↑, n=28) | – | 0,320 | 0,407 | ja | kein Muster |
 | AMZN (bereinigt) | Reaktionstag | 84 | +2,87% | +3,68% (68 % ↑, n=28) | -2,78% (25 % ↑, n=28) | – | 0,004 | 0,014 | ja | belastbar |
 | AMZN (bereinigt) | 1 Woche | 84 | +3,30% | +3,37% (61 % ↑, n=28) | -4,09% (25 % ↑, n=28) | – | 0,006 | 0,019 | ja | belastbar |
-| AMZN (bereinigt) | 1 Monat | 84 | +3,32% | +3,66% (64 % ↑, n=28) | -2,97% (39 % ↑, n=28) | – | 0,023 | 0,053 | ja | belastbar |
+| AMZN (bereinigt) | 1 Monat | 84 | +3,32% | +3,66% (64 % ↑, n=28) | -2,95% (39 % ↑, n=28) | – | 0,023 | 0,054 | ja | belastbar |
 | AMZN (bereinigt) | 60 Tage | 83 | +3,05% | +6,31% (59 % ↑, n=27) | +1,59% (41 % ↑, n=27) | – | 0,118 | 0,194 | ja | kein Muster |
 | META (bereinigt) | Reaktionstag | 56 | +1,86% | +4,71% (61 % ↑, n=18) | -3,40% (33 % ↑, n=18) | – | 0,158 | 0,246 | ja | kein Muster |
 | META (bereinigt) | 1 Woche | 56 | +1,96% | +4,95% (50 % ↑, n=18) | -4,18% (28 % ↑, n=18) | – | 0,206 | 0,289 | ja | kein Muster |
