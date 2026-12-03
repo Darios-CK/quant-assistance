@@ -4,7 +4,7 @@
 - **Ereignisse:** 484 von 18.04.2002 bis 17.11.2026
 - **Typische Überraschung (1 Standardabweichung):** 25,03 %
 - **Quelle:** Yahoo Finance (Gewinntermine mit Konsens) · Kurse: Yahoo Finance, FRED, Bundesbank, EZB (Tageswerte)
-- **Erstellt:** 02.12.2026 00:04
+- **Erstellt:** 03.12.2026 05:22
 
 Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte, wenn die Überraschung um eine typische Größe höher ausfiel. *Oberes/unteres Drittel* = Ereignisse mit den größten bzw. kleinsten Überraschungen (Ø Bewegung, Anteil steigend, Fälle). *Normal* = durchschnittliche Bewegung über gleich viele Tage ohne Bezug zum Ereignis. *q* = p-Wert nach Korrektur für alle Tests dieser Tabelle; belastbar heißt q < 0,10 und mindestens 20 Fälle. *Hälften gleich* = Richtung in der ersten und zweiten Hälfte der Ereignisse dieselbe. *(bereinigt)* = Einzelaktie/Sektor abzüglich Beta × Index (S&P 500 bzw. DAX), Beta aus dem Jahr vor dem Ereignis.
 
@@ -12,11 +12,11 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 |---|---|---:|---:|---|---|---:|---:|---:|---|---|
 | Alle 6 Firmen zusammen (bereinigt) | Reaktionstag | 481 | +1,56% | +2,89% (69 % ↑, n=160) | -0,75% (42 % ↑, n=160) | – | <0,001 | <0,001 | ja | belastbar |
 | Alle 6 Firmen zusammen (bereinigt) | 1 Woche | 481 | +1,70% | +2,69% (61 % ↑, n=160) | -1,24% (36 % ↑, n=160) | – | <0,001 | <0,001 | ja | belastbar |
-| Alle 6 Firmen zusammen (bereinigt) | 1 Monat | 479 | +1,61% | +2,97% (57 % ↑, n=159) | -0,95% (43 % ↑, n=159) | – | 0,001 | 0,008 | ja | belastbar |
+| Alle 6 Firmen zusammen (bereinigt) | 1 Monat | 480 | +1,60% | +2,97% (57 % ↑, n=160) | -0,86% (44 % ↑, n=160) | – | 0,001 | 0,008 | ja | belastbar |
 | Alle 6 Firmen zusammen (bereinigt) | 60 Tage | 475 | +1,78% | +6,89% (68 % ↑, n=158) | +3,10% (44 % ↑, n=158) | – | 0,016 | 0,040 | ja | belastbar |
 | AAPL (bereinigt) | Reaktionstag | 88 | +1,18% | +3,26% (79 % ↑, n=29) | -0,54% (38 % ↑, n=29) | – | 0,032 | 0,070 | ja | belastbar |
 | AAPL (bereinigt) | 1 Woche | 88 | +0,97% | +3,82% (76 % ↑, n=29) | -0,44% (45 % ↑, n=29) | – | 0,189 | 0,278 | ja | kein Muster |
-| AAPL (bereinigt) | 1 Monat | 87 | +1,08% | +4,49% (62 % ↑, n=29) | +0,83% (59 % ↑, n=29) | – | 0,314 | 0,407 | nein | kein Muster |
+| AAPL (bereinigt) | 1 Monat | 88 | +1,06% | +4,49% (62 % ↑, n=29) | +0,83% (59 % ↑, n=29) | – | 0,316 | 0,407 | nein | kein Muster |
 | AAPL (bereinigt) | 60 Tage | 87 | +2,81% | +10,45% (79 % ↑, n=29) | +2,89% (45 % ↑, n=29) | – | 0,086 | 0,151 | ja | Tendenz |
 | MSFT (bereinigt) | Reaktionstag | 99 | +1,76% | +2,94% (76 % ↑, n=33) | -1,31% (45 % ↑, n=33) | – | <0,001 | 0,002 | ja | belastbar |
 | MSFT (bereinigt) | 1 Woche | 99 | +2,22% | +3,41% (70 % ↑, n=33) | -2,60% (33 % ↑, n=33) | – | <0,001 | 0,002 | ja | belastbar |
