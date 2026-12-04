@@ -4,7 +4,7 @@
 - **Ereignisse:** 484 von 18.04.2002 bis 17.11.2026
 - **Typische Überraschung (1 Standardabweichung):** 25,03 %
 - **Quelle:** Yahoo Finance (Gewinntermine mit Konsens) · Kurse: Yahoo Finance, FRED, Bundesbank, EZB (Tageswerte)
-- **Erstellt:** 03.12.2026 05:22
+- **Erstellt:** 04.12.2026 06:09
 
 Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte, wenn die Überraschung um eine typische Größe höher ausfiel. *Oberes/unteres Drittel* = Ereignisse mit den größten bzw. kleinsten Überraschungen (Ø Bewegung, Anteil steigend, Fälle). *Normal* = durchschnittliche Bewegung über gleich viele Tage ohne Bezug zum Ereignis. *q* = p-Wert nach Korrektur für alle Tests dieser Tabelle; belastbar heißt q < 0,10 und mindestens 20 Fälle. *Hälften gleich* = Richtung in der ersten und zweiten Hälfte der Ereignisse dieselbe. *(bereinigt)* = Einzelaktie/Sektor abzüglich Beta × Index (S&P 500 bzw. DAX), Beta aus dem Jahr vor dem Ereignis.
 
@@ -34,8 +34,8 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 | META (bereinigt) | 1 Woche | 56 | +1,96% | +4,95% (50 % ↑, n=18) | -4,18% (28 % ↑, n=18) | – | 0,206 | 0,289 | ja | kein Muster |
 | META (bereinigt) | 1 Monat | 56 | +1,61% | +3,73% (50 % ↑, n=18) | -4,49% (28 % ↑, n=18) | – | 0,357 | 0,434 | ja | kein Muster |
 | META (bereinigt) | 60 Tage | 55 | +0,72% | +9,51% (72 % ↑, n=18) | +1,84% (50 % ↑, n=18) | – | 0,790 | 0,819 | nein | kein Muster |
-| NVDA (bereinigt) | Reaktionstag | 67 | -0,10% | +2,32% (50 % ↑, n=22) | -0,56% (50 % ↑, n=22) | – | 0,922 | 0,922 | nein | kein Muster |
-| NVDA (bereinigt) | 1 Woche | 67 | -0,81% | +1,50% (50 % ↑, n=22) | -1,20% (36 % ↑, n=22) | – | 0,530 | 0,618 | nein | kein Muster |
+| NVDA (bereinigt) | Reaktionstag | 67 | -0,10% | +2,32% (50 % ↑, n=22) | -0,56% (50 % ↑, n=22) | – | 0,923 | 0,923 | nein | kein Muster |
+| NVDA (bereinigt) | 1 Woche | 67 | -0,80% | +1,50% (50 % ↑, n=22) | -1,20% (36 % ↑, n=22) | – | 0,530 | 0,619 | nein | kein Muster |
 | NVDA (bereinigt) | 1 Monat | 66 | -0,92% | +4,07% (50 % ↑, n=22) | -1,17% (50 % ↑, n=22) | – | 0,609 | 0,682 | nein | kein Muster |
 | NVDA (bereinigt) | 60 Tage | 66 | +0,82% | +8,00% (55 % ↑, n=22) | -4,39% (32 % ↑, n=22) | – | 0,774 | 0,819 | nein | kein Muster |
 
