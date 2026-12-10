@@ -4,7 +4,7 @@
 - **Ereignisse:** 422 von 28.07.2004 bis 12.11.2026
 - **Typische Überraschung (1 Standardabweichung):** 30,77 %
 - **Quelle:** Yahoo Finance (Gewinntermine mit Konsens) · Kurse: Yahoo Finance, FRED, Bundesbank, EZB (Tageswerte)
-- **Erstellt:** 09.12.2026 19:11
+- **Erstellt:** 10.12.2026 21:05
 
 Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte, wenn die Überraschung um eine typische Größe höher ausfiel. *Oberes/unteres Drittel* = Ereignisse mit den größten bzw. kleinsten Überraschungen (Ø Bewegung, Anteil steigend, Fälle). *Normal* = durchschnittliche Bewegung über gleich viele Tage ohne Bezug zum Ereignis. *q* = p-Wert nach Korrektur für alle Tests dieser Tabelle; belastbar heißt q < 0,10 und mindestens 20 Fälle. *Hälften gleich* = Richtung in der ersten und zweiten Hälfte der Ereignisse dieselbe. *(bereinigt)* = Einzelaktie/Sektor abzüglich Beta × Index (S&P 500 bzw. DAX), Beta aus dem Jahr vor dem Ereignis.
 
@@ -12,7 +12,7 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 |---|---|---:|---:|---|---|---:|---:|---:|---|---|
 | Alle 6 Firmen zusammen (bereinigt) | Reaktionstag | 422 | +0,21% | +0,24% (58 % ↑, n=140) | -0,33% (39 % ↑, n=140) | – | 0,135 | 0,377 | nein | kein Muster |
 | Alle 6 Firmen zusammen (bereinigt) | 1 Woche | 422 | +0,48% | +0,92% (65 % ↑, n=140) | -0,34% (42 % ↑, n=140) | – | 0,009 | 0,058 | ja | belastbar |
-| Alle 6 Firmen zusammen (bereinigt) | 1 Monat | 420 | +0,30% | +0,64% (53 % ↑, n=140) | -0,00% (47 % ↑, n=140) | – | 0,251 | 0,438 | nein | kein Muster |
+| Alle 6 Firmen zusammen (bereinigt) | 1 Monat | 422 | +0,30% | +0,64% (53 % ↑, n=140) | -0,01% (47 % ↑, n=140) | – | 0,254 | 0,445 | nein | kein Muster |
 | Alle 6 Firmen zusammen (bereinigt) | 60 Tage | 416 | -0,12% | +0,73% (50 % ↑, n=138) | +0,33% (51 % ↑, n=138) | – | 0,762 | 0,853 | nein | kein Muster |
 | SAP.DE (bereinigt) | Reaktionstag | 67 | -0,60% | -1,09% (55 % ↑, n=22) | +0,59% (50 % ↑, n=22) | – | 0,289 | 0,475 | nein | kein Muster |
 | SAP.DE (bereinigt) | 1 Woche | 67 | -0,90% | -0,28% (55 % ↑, n=22) | +1,55% (64 % ↑, n=22) | – | 0,179 | 0,387 | nein | kein Muster |
@@ -20,11 +20,11 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 | SAP.DE (bereinigt) | 60 Tage | 66 | -2,07% | -1,39% (45 % ↑, n=22) | +4,29% (73 % ↑, n=22) | – | 0,109 | 0,340 | nein | kein Muster |
 | SIE.DE (bereinigt) | Reaktionstag | 67 | +0,54% | +1,19% (64 % ↑, n=22) | -0,10% (50 % ↑, n=22) | – | 0,148 | 0,377 | ja | kein Muster |
 | SIE.DE (bereinigt) | 1 Woche | 67 | +0,81% | +1,52% (64 % ↑, n=22) | -0,56% (50 % ↑, n=22) | – | 0,084 | 0,338 | ja | Tendenz |
-| SIE.DE (bereinigt) | 1 Monat | 66 | +0,73% | +1,58% (64 % ↑, n=22) | +0,46% (55 % ↑, n=22) | – | 0,199 | 0,397 | ja | kein Muster |
+| SIE.DE (bereinigt) | 1 Monat | 67 | +0,73% | +1,58% (64 % ↑, n=22) | +0,46% (55 % ↑, n=22) | – | 0,194 | 0,388 | ja | kein Muster |
 | SIE.DE (bereinigt) | 60 Tage | 66 | -0,36% | +0,90% (50 % ↑, n=22) | +0,80% (41 % ↑, n=22) | – | 0,645 | 0,821 | nein | kein Muster |
 | ALV.DE (bereinigt) | Reaktionstag | 66 | +0,25% | +0,63% (68 % ↑, n=22) | -0,86% (27 % ↑, n=22) | – | 0,225 | 0,420 | ja | kein Muster |
 | ALV.DE (bereinigt) | 1 Woche | 66 | +0,41% | +1,85% (86 % ↑, n=22) | -0,28% (41 % ↑, n=22) | – | 0,170 | 0,387 | ja | kein Muster |
-| ALV.DE (bereinigt) | 1 Monat | 65 | +0,05% | +0,94% (62 % ↑, n=21) | +0,47% (57 % ↑, n=21) | – | 0,914 | 0,914 | nein | kein Muster |
+| ALV.DE (bereinigt) | 1 Monat | 66 | +0,04% | +0,92% (64 % ↑, n=22) | +0,56% (59 % ↑, n=22) | – | 0,937 | 0,937 | nein | kein Muster |
 | ALV.DE (bereinigt) | 60 Tage | 65 | -0,13% | +0,46% (57 % ↑, n=21) | +0,48% (67 % ↑, n=21) | – | 0,836 | 0,873 | nein | kein Muster |
 | DTE.DE (bereinigt) | Reaktionstag | 67 | -0,06% | -0,02% (55 % ↑, n=22) | -0,04% (45 % ↑, n=22) | – | 0,841 | 0,873 | nein | kein Muster |
 | DTE.DE (bereinigt) | 1 Woche | 67 | +0,11% | +0,43% (59 % ↑, n=22) | +0,06% (55 % ↑, n=22) | – | 0,753 | 0,853 | nein | kein Muster |
