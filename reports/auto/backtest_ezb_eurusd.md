@@ -5,7 +5,7 @@
 - **Markt:** EUR/USD · **Regel:** ereignis (auch short) · **Kosten:** 1,0 Bp je Positionswechsel
 - **Gewählte Parameter:** {"halten": 1, "schwelle": 1.0} – ausgewählt nur auf Daten vor 01.01.2018
 - **Getestete Varianten:** 12 in diesem Lauf, 12 insgesamt für eurusd/ereignis (Versuchsprotokoll) · 83 % der Varianten mit positivem Sharpe vor dem Testzeitraum
-- **Erstellt:** 10.12.2026 21:05
+- **Erstellt:** 11.12.2026 22:12
 
 ## Einordnung: ❌ hält nicht stand: Deflated Sharpe ≤ 0,95 (Glück nicht auszuschließen); PBO ≥ 0,5 (Auswahl nicht besser als Zufall)
 
@@ -19,12 +19,12 @@
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Entwicklung (Parameterwahl) | 2003–2017 | +0,8 % | 0,32 | 0,42 | -7,9 % | 0,11 | +2,7 % | +1 % |
 | **Test (nie zur Wahl genutzt)** | 2018–2026 | +0,4 % | 0,40 | 0,75 | -1,1 % | 0,33 | +0,9 % | +1 % |
-| Kaufen-und-Halten im Test | 2018–2026 | -1,1 % | -0,12 | -0,18 | -23,3 % | -0,05 | +7,1 % | – |
+| Kaufen-und-Halten im Test | 2018–2026 | -1,1 % | -0,12 | -0,17 | -23,3 % | -0,05 | +7,0 % | – |
 | Walk-Forward (jährlich neu gewählt) | 2008–2026 | +0,8 % | 0,24 | 0,32 | -8,9 % | 0,09 | +3,5 % | – |
 
 ## Risiko im Testzeitraum
 
-Schiefe 7,75 · Kurtosis (Überschuss) 288,0 · Trefferquote 69 % · Gewinn/Verlust-Verhältnis 1,02 · VaR 95 % (1 Tag) +0,00 % · Expected Shortfall 95 % -0,00 % · Turnover 3,5 Wechsel p. a. · Beta -0,00 · Alpha p. a. +0,4 % · Korrelation an den 10 % schlechtesten Markttagen -0,08
+Schiefe 7,75 · Kurtosis (Überschuss) 288,1 · Trefferquote 69 % · Gewinn/Verlust-Verhältnis 1,02 · VaR 95 % (1 Tag) +0,00 % · Expected Shortfall 95 % -0,00 % · Turnover 3,5 Wechsel p. a. · Beta -0,00 · Alpha p. a. +0,4 % · Korrelation an den 10 % schlechtesten Markttagen -0,08
 
 ## Stresstests (gewählte Parameter, Gesamtrendite in der Phase)
 
