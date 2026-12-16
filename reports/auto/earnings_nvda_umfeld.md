@@ -4,7 +4,7 @@
 - **Ereignisse:** 67 von 13.02.2007 bis 17.11.2026
 - **Typische Überraschung (1 Standardabweichung):** 11,52 %
 - **Quelle:** Yahoo Finance (Gewinntermine mit Konsens) · Kurse: Yahoo Finance, FRED, Bundesbank, EZB (Tageswerte)
-- **Erstellt:** 16.12.2026 01:26
+- **Erstellt:** 16.12.2026 16:11
 
 Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte, wenn die Überraschung um eine typische Größe höher ausfiel. *Oberes/unteres Drittel* = Ereignisse mit den größten bzw. kleinsten Überraschungen (Ø Bewegung, Anteil steigend, Fälle). *Normal* = durchschnittliche Bewegung über gleich viele Tage ohne Bezug zum Ereignis. *q* = p-Wert nach Korrektur für alle Tests dieser Tabelle; belastbar heißt q < 0,10 und mindestens 20 Fälle. *Hälften gleich* = Richtung in der ersten und zweiten Hälfte der Ereignisse dieselbe. *(bereinigt)* = Einzelaktie/Sektor abzüglich Beta × Index (S&P 500 bzw. DAX), Beta aus dem Jahr vor dem Ereignis.
 
@@ -28,11 +28,11 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 | ASML (bereinigt) | 60 Tage | 66 | +0,57% | -0,11% (55 % ↑, n=22) | +1,29% (55 % ↑, n=22) | – | 0,688 | 0,958 | nein | kein Muster |
 | SAP.DE (bereinigt) | Reaktionstag | 67 | +0,01% | -0,01% (55 % ↑, n=22) | -0,29% (41 % ↑, n=22) | – | 0,943 | 0,958 | nein | kein Muster |
 | SAP.DE (bereinigt) | 1 Woche | 67 | +0,07% | -0,39% (36 % ↑, n=22) | -0,58% (41 % ↑, n=22) | – | 0,820 | 0,958 | nein | kein Muster |
-| SAP.DE (bereinigt) | 1 Monat | 66 | +0,84% | +2,59% (77 % ↑, n=22) | +1,36% (50 % ↑, n=22) | – | 0,137 | 0,823 | ja | kein Muster |
-| SAP.DE (bereinigt) | 60 Tage | 66 | +1,81% | +4,61% (82 % ↑, n=22) | +1,23% (45 % ↑, n=22) | – | 0,119 | 0,823 | ja | kein Muster |
+| SAP.DE (bereinigt) | 1 Monat | 67 | +0,81% | +1,99% (73 % ↑, n=22) | +1,36% (50 % ↑, n=22) | – | 0,152 | 0,881 | ja | kein Muster |
+| SAP.DE (bereinigt) | 60 Tage | 66 | +1,81% | +4,61% (82 % ↑, n=22) | +1,23% (45 % ↑, n=22) | – | 0,119 | 0,881 | ja | kein Muster |
 | Bitcoin | Reaktionstag | 49 | -0,12% | -0,61% (44 % ↑, n=16) | -0,61% (38 % ↑, n=16) | +0,17% | 0,778 | 0,958 | nein | kein Muster |
-| Bitcoin | 1 Woche | 49 | +1,99% | +0,80% (50 % ↑, n=16) | -1,61% (44 % ↑, n=16) | +1,05% | 0,086 | 0,823 | ja | Tendenz |
-| Bitcoin | 1 Monat | 49 | +4,24% | +6,50% (62 % ↑, n=16) | +3,78% (69 % ↑, n=16) | +3,98% | 0,083 | 0,823 | ja | Tendenz |
+| Bitcoin | 1 Woche | 49 | +1,99% | +0,80% (50 % ↑, n=16) | -1,61% (44 % ↑, n=16) | +1,05% | 0,086 | 0,881 | ja | Tendenz |
+| Bitcoin | 1 Monat | 49 | +4,24% | +6,50% (62 % ↑, n=16) | +3,78% (69 % ↑, n=16) | +3,98% | 0,083 | 0,881 | ja | Tendenz |
 | Bitcoin | 60 Tage | 48 | -0,98% | +7,26% (56 % ↑, n=16) | +18,37% (81 % ↑, n=16) | +13,01% | 0,815 | 0,958 | nein | kein Muster |
 
 ## Hinweise
