@@ -4,7 +4,7 @@
 - **Ereignisse:** 67 von 13.02.2007 bis 17.11.2026
 - **Typische Überraschung (1 Standardabweichung):** 11,52 %
 - **Quelle:** Yahoo Finance (Gewinntermine mit Konsens) · Kurse: Yahoo Finance, FRED, Bundesbank, EZB (Tageswerte)
-- **Erstellt:** 17.12.2026 11:50
+- **Erstellt:** 18.12.2026 11:30
 
 Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte, wenn die Überraschung um eine typische Größe höher ausfiel. *Oberes/unteres Drittel* = Ereignisse mit den größten bzw. kleinsten Überraschungen (Ø Bewegung, Anteil steigend, Fälle). *Normal* = durchschnittliche Bewegung über gleich viele Tage ohne Bezug zum Ereignis. *q* = p-Wert nach Korrektur für alle Tests dieser Tabelle; belastbar heißt q < 0,10 und mindestens 20 Fälle. *Hälften gleich* = Richtung in der ersten und zweiten Hälfte der Ereignisse dieselbe. *(bereinigt)* = Einzelaktie/Sektor abzüglich Beta × Index (S&P 500 bzw. DAX), Beta aus dem Jahr vor dem Ereignis.
 
@@ -12,19 +12,19 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 |---|---|---:|---:|---|---|---:|---:|---:|---|---|
 | NVDA (bereinigt) | Reaktionstag | 67 | -0,10% | +2,32% (50 % ↑, n=22) | -0,56% (50 % ↑, n=22) | – | 0,923 | 0,958 | nein | kein Muster |
 | NVDA (bereinigt) | 1 Woche | 67 | -0,80% | +1,50% (50 % ↑, n=22) | -1,20% (36 % ↑, n=22) | – | 0,530 | 0,958 | nein | kein Muster |
-| NVDA (bereinigt) | 1 Monat | 66 | -0,92% | +4,07% (50 % ↑, n=22) | -1,17% (50 % ↑, n=22) | – | 0,609 | 0,958 | nein | kein Muster |
+| NVDA (bereinigt) | 1 Monat | 67 | -0,93% | +3,47% (45 % ↑, n=22) | -1,17% (50 % ↑, n=22) | – | 0,598 | 0,958 | nein | kein Muster |
 | NVDA (bereinigt) | 60 Tage | 66 | +0,82% | +8,00% (55 % ↑, n=22) | -4,39% (32 % ↑, n=22) | – | 0,774 | 0,958 | nein | kein Muster |
 | AMD (bereinigt) | Reaktionstag | 67 | -0,05% | +0,99% (55 % ↑, n=22) | +0,24% (50 % ↑, n=22) | – | 0,889 | 0,958 | nein | kein Muster |
 | AMD (bereinigt) | 1 Woche | 67 | -0,92% | +0,37% (64 % ↑, n=22) | -0,78% (36 % ↑, n=22) | – | 0,350 | 0,958 | ja | kein Muster |
-| AMD (bereinigt) | 1 Monat | 66 | -0,13% | +3,85% (45 % ↑, n=22) | -2,48% (41 % ↑, n=22) | – | 0,952 | 0,958 | nein | kein Muster |
+| AMD (bereinigt) | 1 Monat | 67 | -0,12% | +2,90% (45 % ↑, n=22) | -2,48% (41 % ↑, n=22) | – | 0,955 | 0,958 | nein | kein Muster |
 | AMD (bereinigt) | 60 Tage | 66 | -1,97% | +2,71% (45 % ↑, n=22) | -7,50% (41 % ↑, n=22) | – | 0,594 | 0,958 | nein | kein Muster |
 | TSM (bereinigt) | Reaktionstag | 67 | +0,34% | +0,70% (55 % ↑, n=22) | +0,23% (59 % ↑, n=22) | – | 0,183 | 0,881 | ja | kein Muster |
 | TSM (bereinigt) | 1 Woche | 67 | +0,09% | -0,82% (41 % ↑, n=22) | +0,43% (64 % ↑, n=22) | – | 0,806 | 0,958 | nein | kein Muster |
-| TSM (bereinigt) | 1 Monat | 66 | +0,24% | +1,42% (68 % ↑, n=22) | +0,99% (59 % ↑, n=22) | – | 0,748 | 0,958 | ja | kein Muster |
+| TSM (bereinigt) | 1 Monat | 67 | +0,25% | +1,32% (68 % ↑, n=22) | +0,99% (59 % ↑, n=22) | – | 0,741 | 0,958 | ja | kein Muster |
 | TSM (bereinigt) | 60 Tage | 66 | +1,41% | +4,41% (68 % ↑, n=22) | +3,22% (68 % ↑, n=22) | – | 0,288 | 0,958 | ja | kein Muster |
 | ASML (bereinigt) | Reaktionstag | 67 | +0,01% | +0,25% (41 % ↑, n=22) | -0,03% (45 % ↑, n=22) | – | 0,958 | 0,958 | nein | kein Muster |
 | ASML (bereinigt) | 1 Woche | 67 | -0,11% | -1,16% (36 % ↑, n=22) | -0,78% (36 % ↑, n=22) | – | 0,773 | 0,958 | nein | kein Muster |
-| ASML (bereinigt) | 1 Monat | 66 | +0,49% | +1,07% (59 % ↑, n=22) | +0,40% (59 % ↑, n=22) | – | 0,542 | 0,958 | ja | kein Muster |
+| ASML (bereinigt) | 1 Monat | 67 | +0,50% | +1,42% (64 % ↑, n=22) | +0,40% (59 % ↑, n=22) | – | 0,532 | 0,958 | ja | kein Muster |
 | ASML (bereinigt) | 60 Tage | 66 | +0,57% | -0,11% (55 % ↑, n=22) | +1,29% (55 % ↑, n=22) | – | 0,688 | 0,958 | nein | kein Muster |
 | SAP.DE (bereinigt) | Reaktionstag | 67 | +0,01% | -0,01% (55 % ↑, n=22) | -0,29% (41 % ↑, n=22) | – | 0,943 | 0,958 | nein | kein Muster |
 | SAP.DE (bereinigt) | 1 Woche | 67 | +0,07% | -0,39% (36 % ↑, n=22) | -0,58% (41 % ↑, n=22) | – | 0,820 | 0,958 | nein | kein Muster |

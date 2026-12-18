@@ -4,7 +4,7 @@
 - **Ereignisse:** 483 von 18.04.2002 bis 17.11.2026
 - **Typische Überraschung (1 Standardabweichung):** 27,64 %
 - **Quelle:** Yahoo Finance (Gewinntermine mit Konsens) · Kurse: Yahoo Finance, FRED, Bundesbank, EZB (Tageswerte)
-- **Erstellt:** 17.12.2026 11:49
+- **Erstellt:** 18.12.2026 11:30
 
 Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte, wenn die Überraschung um eine typische Größe höher ausfiel. *Oberes/unteres Drittel* = Ereignisse mit den größten bzw. kleinsten Überraschungen (Ø Bewegung, Anteil steigend, Fälle). *Normal* = durchschnittliche Bewegung über gleich viele Tage ohne Bezug zum Ereignis. *q* = p-Wert nach Korrektur für alle Tests dieser Tabelle; belastbar heißt q < 0,10 und mindestens 20 Fälle. *Hälften gleich* = Richtung in der ersten und zweiten Hälfte der Ereignisse dieselbe. *(bereinigt)* = Einzelaktie/Sektor abzüglich Beta × Index (S&P 500 bzw. DAX), Beta aus dem Jahr vor dem Ereignis.
 
@@ -12,7 +12,7 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 |---|---|---:|---:|---|---|---:|---:|---:|---|---|
 | Alle 6 Firmen zusammen (bereinigt) | Reaktionstag | 480 | +1,37% | +2,72% (68 % ↑, n=160) | -0,80% (41 % ↑, n=160) | – | <0,001 | <0,001 | ja | belastbar |
 | Alle 6 Firmen zusammen (bereinigt) | 1 Woche | 480 | +1,52% | +2,48% (61 % ↑, n=160) | -1,16% (36 % ↑, n=160) | – | <0,001 | 0,002 | ja | belastbar |
-| Alle 6 Firmen zusammen (bereinigt) | 1 Monat | 479 | +1,43% | +2,57% (56 % ↑, n=159) | -0,69% (44 % ↑, n=159) | – | 0,004 | 0,021 | ja | belastbar |
+| Alle 6 Firmen zusammen (bereinigt) | 1 Monat | 480 | +1,43% | +2,58% (56 % ↑, n=160) | -0,60% (44 % ↑, n=160) | – | 0,004 | 0,021 | ja | belastbar |
 | Alle 6 Firmen zusammen (bereinigt) | 60 Tage | 474 | +1,87% | +6,64% (68 % ↑, n=158) | +2,84% (44 % ↑, n=158) | – | 0,011 | 0,034 | ja | belastbar |
 | AAPL (bereinigt) | Reaktionstag | 88 | +0,76% | +3,16% (79 % ↑, n=29) | -0,49% (38 % ↑, n=29) | – | 0,171 | 0,269 | ja | kein Muster |
 | AAPL (bereinigt) | 1 Woche | 88 | +1,02% | +3,66% (76 % ↑, n=29) | -0,73% (41 % ↑, n=29) | – | 0,165 | 0,269 | ja | kein Muster |
@@ -36,7 +36,7 @@ Lesehilfe: *Je typ. Überraschung* = wie stark sich der Markt im Schnitt bewegte
 | META (bereinigt) | 60 Tage | 55 | +0,93% | +8,39% (67 % ↑, n=18) | +0,85% (50 % ↑, n=18) | – | 0,728 | 0,784 | nein | kein Muster |
 | NVDA (bereinigt) | Reaktionstag | 67 | -0,10% | +2,32% (50 % ↑, n=22) | -0,56% (50 % ↑, n=22) | – | 0,923 | 0,923 | nein | kein Muster |
 | NVDA (bereinigt) | 1 Woche | 67 | -0,80% | +1,50% (50 % ↑, n=22) | -1,20% (36 % ↑, n=22) | – | 0,530 | 0,619 | nein | kein Muster |
-| NVDA (bereinigt) | 1 Monat | 66 | -0,92% | +4,07% (50 % ↑, n=22) | -1,17% (50 % ↑, n=22) | – | 0,609 | 0,682 | nein | kein Muster |
+| NVDA (bereinigt) | 1 Monat | 67 | -0,93% | +3,47% (45 % ↑, n=22) | -1,17% (50 % ↑, n=22) | – | 0,598 | 0,670 | nein | kein Muster |
 | NVDA (bereinigt) | 60 Tage | 66 | +0,82% | +8,00% (55 % ↑, n=22) | -4,39% (32 % ↑, n=22) | – | 0,774 | 0,803 | nein | kein Muster |
 
 ## Hinweise
