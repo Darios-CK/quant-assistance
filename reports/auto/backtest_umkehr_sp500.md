@@ -5,13 +5,13 @@
 - **Markt:** S&P 500 · **Regel:** umkehr (nur long) · **Kosten:** 3,0 Bp je Positionswechsel
 - **Gewählte Parameter:** {"tage": 5, "schwelle": 2.0, "halten": 5} – ausgewählt nur auf Daten vor 01.01.2015
 - **Getestete Varianten:** 8 in diesem Lauf, 8 insgesamt für sp500/umkehr (Versuchsprotokoll) · 100 % der Varianten mit positivem Sharpe vor dem Testzeitraum
-- **Erstellt:** 22.12.2026 12:52
+- **Erstellt:** 23.12.2026 12:32
 
 ## Einordnung: ❌ hält nicht stand: Deflated Sharpe ≤ 0,95 (Glück nicht auszuschließen)
 
 - **Sharpe Entwicklung → Test:** 0,22 → 0,13 (-44 %) · Kaufen-und-Halten im Test: 0,69
 - **Deflated Sharpe** (Entwicklungsdaten, 8 Versuche berücksichtigt): 0,92 – Wahrscheinlichkeit, dass der echte Sharpe über 0 liegt (Ziel > 0,95)
-- **PBO** (Entwicklungsdaten, 8 Blöcke): 0,24 – Anteil der Aufteilungen, in denen die beste Variante danach unter dem Median lag (Ziel < 0,5)
+- **PBO** (Entwicklungsdaten, 8 Blöcke): 0,21 – Anteil der Aufteilungen, in denen die beste Variante danach unter dem Median lag (Ziel < 0,5)
 
 ## Ergebnisse nach Kosten
 
