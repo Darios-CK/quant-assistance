@@ -5,7 +5,7 @@
 - **Markt:** DAX · **Regel:** trend (nur long) · **Kosten:** 5,0 Bp je Positionswechsel
 - **Gewählte Parameter:** {"schnell": 50, "langsam": 150} – ausgewählt nur auf Daten vor 01.01.2017
 - **Getestete Varianten:** 9 in diesem Lauf, 9 insgesamt für dax/trend (Versuchsprotokoll) · 100 % der Varianten mit positivem Sharpe vor dem Testzeitraum
-- **Erstellt:** 23.12.2026 12:32
+- **Erstellt:** 24.12.2026 12:41
 
 ## Einordnung: ✅ hält der Prüfung stand, schlägt Kaufen-und-Halten aber nicht
 
@@ -24,7 +24,7 @@
 
 ## Risiko im Testzeitraum
 
-Schiefe -1,89 · Kurtosis (Überschuss) 21,1 · Trefferquote 53 % · Gewinn/Verlust-Verhältnis 0,93 · VaR 95 % (1 Tag) -1,35 % · Expected Shortfall 95 % -2,29 % · Turnover 1,8 Wechsel p. a. · Beta 0,60 · Alpha p. a. -2,9 % · Korrelation an den 10 % schlechtesten Markttagen 0,65
+Schiefe -1,90 · Kurtosis (Überschuss) 21,2 · Trefferquote 53 % · Gewinn/Verlust-Verhältnis 0,93 · VaR 95 % (1 Tag) -1,35 % · Expected Shortfall 95 % -2,29 % · Turnover 1,8 Wechsel p. a. · Beta 0,60 · Alpha p. a. -2,9 % · Korrelation an den 10 % schlechtesten Markttagen 0,65
 
 ## Stresstests (gewählte Parameter, Gesamtrendite in der Phase)
 
