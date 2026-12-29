@@ -5,7 +5,7 @@
 - **Markt:** EUR/USD · **Regel:** ereignis (auch short) · **Kosten:** 1,0 Bp je Positionswechsel
 - **Gewählte Parameter:** {"halten": 1, "schwelle": 1.0} – ausgewählt nur auf Daten vor 01.01.2018
 - **Getestete Varianten:** 12 in diesem Lauf, 12 insgesamt für eurusd/ereignis (Versuchsprotokoll) · 83 % der Varianten mit positivem Sharpe vor dem Testzeitraum
-- **Erstellt:** 28.12.2026 14:39
+- **Erstellt:** 29.12.2026 13:47
 
 ## Einordnung: ❌ hält nicht stand: Deflated Sharpe ≤ 0,95 (Glück nicht auszuschließen); PBO ≥ 0,5 (Auswahl nicht besser als Zufall)
 
@@ -24,7 +24,7 @@
 
 ## Risiko im Testzeitraum
 
-Schiefe 7,77 · Kurtosis (Überschuss) 289,4 · Trefferquote 69 % · Gewinn/Verlust-Verhältnis 1,02 · VaR 95 % (1 Tag) -0,00 % · Expected Shortfall 95 % -0,00 % · Turnover 3,4 Wechsel p. a. · Beta -0,00 · Alpha p. a. +0,4 % · Korrelation an den 10 % schlechtesten Markttagen -0,07
+Schiefe 7,77 · Kurtosis (Überschuss) 289,5 · Trefferquote 69 % · Gewinn/Verlust-Verhältnis 1,02 · VaR 95 % (1 Tag) +0,00 % · Expected Shortfall 95 % -0,00 % · Turnover 3,4 Wechsel p. a. · Beta -0,00 · Alpha p. a. +0,4 % · Korrelation an den 10 % schlechtesten Markttagen -0,07
 
 ## Stresstests (gewählte Parameter, Gesamtrendite in der Phase)
 
