@@ -5,11 +5,11 @@
 - **Markt:** S&P 500 · **Regel:** umkehr (nur long) · **Kosten:** 3,0 Bp je Positionswechsel
 - **Gewählte Parameter:** {"tage": 5, "schwelle": 2.0, "halten": 5} – ausgewählt nur auf Daten vor 01.01.2015
 - **Getestete Varianten:** 8 in diesem Lauf, 8 insgesamt für sp500/umkehr (Versuchsprotokoll) · 100 % der Varianten mit positivem Sharpe vor dem Testzeitraum
-- **Erstellt:** 29.12.2026 13:47
+- **Erstellt:** 30.12.2026 13:00
 
 ## Einordnung: ❌ hält nicht stand: Deflated Sharpe ≤ 0,95 (Glück nicht auszuschließen)
 
-- **Sharpe Entwicklung → Test:** 0,22 → 0,12 (-45 %) · Kaufen-und-Halten im Test: 0,69
+- **Sharpe Entwicklung → Test:** 0,22 → 0,12 (-46 %) · Kaufen-und-Halten im Test: 0,69
 - **Deflated Sharpe** (Entwicklungsdaten, 8 Versuche berücksichtigt): 0,92 – Wahrscheinlichkeit, dass der echte Sharpe über 0 liegt (Ziel > 0,95)
 - **PBO** (Entwicklungsdaten, 8 Blöcke): 0,24 – Anteil der Aufteilungen, in denen die beste Variante danach unter dem Median lag (Ziel < 0,5)
 
@@ -24,7 +24,7 @@
 
 ## Risiko im Testzeitraum
 
-Schiefe -0,53 · Kurtosis (Überschuss) 102,2 · Trefferquote 53 % · Gewinn/Verlust-Verhältnis 0,97 · VaR 95 % (1 Tag) +0,00 % · Expected Shortfall 95 % -0,06 % · Turnover 5,2 Wechsel p. a. · Beta 0,37 · Alpha p. a. -3,2 % · Korrelation an den 10 % schlechtesten Markttagen 0,73
+Schiefe -0,53 · Kurtosis (Überschuss) 102,3 · Trefferquote 53 % · Gewinn/Verlust-Verhältnis 0,97 · VaR 95 % (1 Tag) +0,00 % · Expected Shortfall 95 % -0,06 % · Turnover 5,2 Wechsel p. a. · Beta 0,37 · Alpha p. a. -3,2 % · Korrelation an den 10 % schlechtesten Markttagen 0,73
 
 ## Stresstests (gewählte Parameter, Gesamtrendite in der Phase)
 
