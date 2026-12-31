@@ -5,7 +5,7 @@
 - **Markt:** S&P 500 · **Regel:** umkehr (nur long) · **Kosten:** 3,0 Bp je Positionswechsel
 - **Gewählte Parameter:** {"tage": 5, "schwelle": 2.0, "halten": 5} – ausgewählt nur auf Daten vor 01.01.2015
 - **Getestete Varianten:** 8 in diesem Lauf, 8 insgesamt für sp500/umkehr (Versuchsprotokoll) · 100 % der Varianten mit positivem Sharpe vor dem Testzeitraum
-- **Erstellt:** 30.12.2026 13:00
+- **Erstellt:** 31.12.2026 13:20
 
 ## Einordnung: ❌ hält nicht stand: Deflated Sharpe ≤ 0,95 (Glück nicht auszuschließen)
 
@@ -19,7 +19,7 @@
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Entwicklung (Parameterwahl) | 1928–2014 | +1,6 % | 0,22 | 0,32 | -42,3 % | 0,04 | +9,3 % | +9 % |
 | **Test (nie zur Wahl genutzt)** | 2015–2026 | +0,7 % | 0,12 | 0,17 | -34,0 % | 0,02 | +10,8 % | +7 % |
-| Kaufen-und-Halten im Test | 2015–2026 | +11,3 % | 0,69 | 0,97 | -33,9 % | 0,33 | +17,7 % | – |
+| Kaufen-und-Halten im Test | 2015–2026 | +11,2 % | 0,69 | 0,96 | -33,9 % | 0,33 | +17,7 % | – |
 | Walk-Forward (jährlich neu gewählt) | 1933–2026 | +1,2 % | 0,18 | 0,24 | -43,5 % | 0,03 | +9,7 % | – |
 
 ## Risiko im Testzeitraum
